@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<h1>Гараас өгөгдсөн бүхэл тоо 10-тай тэнцүү эсэхийг ол.</h1>
+<style>
+    body {
+        background-color: lime;
+        width: 1000px;
+        height: 600px;
+        border: 2px solid black;
+    }
+</style>
+</head>
+<body>
+    <input type="number" id="num1">
+    <button onclick="a()">check</button>
+    <p id="dem"></p>
+    <script>
+        function a(){
+            var a;
+            a=Number(document.getElementById("num1").value);
+            if(a==10){
+                document.getElementById("dem").innerHTML = "10-tai tentsuu";
+            }
+            else{
+                document.getElementById("dem").innerHTML = "10-tai tentsuu bish";
+            }
+        }
+    </script>
+    <a href="index.html" style="text-decoration: none;">dasgal 1</a>
+    <a href="dasdsadsa 2.html" style="text-decoration: none;">dasgal 2</a>
+    <a href="dasdsadsa 3.html" style="text-decoration: none;">dasgal 3</a>
+</body>
+</html>
